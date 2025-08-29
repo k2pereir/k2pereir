@@ -6,10 +6,9 @@
 
 
 # About me 
-I'm an Engineering student at the University of Waterloo, Canada currently interning at AMD. 
+I'm an engineering undergraduate student at the University of Waterloo. I've previously interned at AMD and Untether AI. 
 
-I'm learning more about Blender and React to create a new (and prettier!) personal portfolio. 
-I'm also hoping to learn more about computer vision and start working on some hardware projects!! 
+Currently learning more about Blender, computer vision, and playing around with music tech. Hoping to learn more about hardware and the intersection of software and robotics! 
 
 ✉️ You can reach me at k2pereir@uwaterloo.ca <br>
 🤝 Or connect with me on [LinkedIn](www.linkedin.com/in/kaelyn-pereira)
