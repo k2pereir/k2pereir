@@ -6,9 +6,9 @@
 
 
 # About me 
-I'm an engineering undergraduate student at the University of Waterloo. I've previously interned at AMD and Untether AI. 
+I'm an engineering undergraduate student at the University of Waterloo, interning @ Shopify! Prev @ AMD, Untether AI
 
-Currently learning more about Blender, computer vision, and playing around with music tech. Hoping to learn more about hardware and the intersection of software and robotics! 
+Currently playing around with reinforcement learning and cars 👀, hoping to explore the intersection of swe and robotics
 
 ✉️ You can reach me at k2pereir@uwaterloo.ca <br>
 🤝 Or connect with me on [LinkedIn](www.linkedin.com/in/kaelyn-pereira)
